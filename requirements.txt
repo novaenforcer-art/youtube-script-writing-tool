@@ -1,0 +1,6 @@
+langchain
+streamlit
+tiktoken
+python-dotenv
+pinecone-client
+duckduckgo-search
